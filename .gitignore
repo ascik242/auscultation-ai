@@ -1,0 +1,10 @@
+# Sensitive database credentials
+config/database.php
+
+# Runtime logs
+logs/*.log
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp

@@ -1,0 +1,8 @@
+DirectoryIndex index.php index.html
+
+RewriteEngine On
+# Agar fayl mavjud bo'lsa, o'zini ochadi
+RewriteCond %{REQUEST_FILENAME} !-f
+# API papkasi ichidagi so'rovlarni index.php ga yo'naltiramiz
+RewriteRule ^api/(contact|health|events)/?$ api/$1/index.php [L,QSA]
+
